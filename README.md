@@ -85,10 +85,9 @@ Worked on an enterprise-level project using Angular and related technologies.
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Hafispk87&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hafispk87&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Hafispk87&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hafispk87&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
-
 ---
 
 ## 🤝 Connect With Me
